@@ -1,0 +1,5 @@
+tp2_ipc
+*.o
+.DS_Store
+logs/
+output/
